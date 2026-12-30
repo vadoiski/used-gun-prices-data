@@ -1,0 +1,11 @@
+{
+ "code": 37,
+ "name": "6.9.2",
+ "file": "GunPrices-6.9.2.exe",
+ "size": 13287936,
+ "sha256": "ea87662a63b92638de0f2a5626ecdc5db104198b2dd2d5e6b6a03a505609058b",
+ "sig": "jXXIilKJRWZejeifa514RBeSUfANY2yIKxiNvAtmdvTwd6+9vAjkERcaJEFhwgyIorZMbPke/xk6i0X8TzWKCg==",
+ "notes": [
+  "The Windows app opens its window in a more standard way, because Microsoft Defender flagged version 6.9.1."
+ ]
+}
