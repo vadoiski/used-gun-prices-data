@@ -10,6 +10,8 @@ Prices are asking prices and can change. Each link goes to the dealer that has t
 
 `news.json`: the week's five gun and ammo news stories, summed up in our own words, with links to the sources. Replaced every Monday.
 
+`lists.json`: the date of each list, so the apps download only what is newer than theirs.
+
 `updates.json`: the history of updates: what each app version added, changed or removed, and how many listings each Monday list added and removed.
 
-`app/` holds the Gun prices apps for Android and Windows, and `pack.json`, the small signed updates that their Update features button downloads.
+`app/` holds the Gun prices apps for Android and Windows, and `pack.json`, the small signed updates that their Update button downloads.
