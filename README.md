@@ -15,3 +15,5 @@ Prices are asking prices and can change. Each link goes to the dealer that has t
 `updates.json`: the history of updates: what each app version added, changed or removed, and how many listings each Monday list added and removed.
 
 `app/` holds the Gun prices apps for Android and Windows, and `pack.json`, the small signed updates that their Update button downloads.
+
+`web/publish.py` holds the Gun prices web app for iPhone and iPad, and puts it on its own address when its owner runs it.
